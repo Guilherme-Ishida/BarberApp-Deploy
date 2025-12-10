@@ -93,3 +93,15 @@ Esperado: Swagger UI abrir
 Schedule Service: http://localhost:8083/swagger-ui/index.html
 
 Esperado: Swagger UI abrir
+
+Health check (se existir no projeto)
+
+Se vocês usam Spring Boot Actuator:
+
+http://localhost:8081/actuator/health
+
+http://localhost:8082/actuator/health
+
+http://localhost:8083/actuator/health
+
+Esperado: JSON com "status":"UP".

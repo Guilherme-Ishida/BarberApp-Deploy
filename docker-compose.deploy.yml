@@ -18,7 +18,7 @@ services:
       test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-p${MYSQL_ROOT_PASSWORD}"]
       interval: 10s
       timeout: 5s
-      retries: 5
+      retries: 15
 
   auth-service:
     image: ${AUTH_IMAGE}:${AUTH_IMAGE_TAG}
